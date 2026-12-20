@@ -76,3 +76,7 @@ MIT License
 ---
 
 **项目意义**：探索在AI时代，如何通过模型协同实现"术业有专攻"，让大型应用系统能够智能选择最合适的模型来解决具体问题。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
